@@ -1,7 +1,4 @@
 version: 1
-extends:
-- https://raw.githubusercontent.com/impact-scholars/impact-scholars.github.io/v0.2.0/nexus.yml
-- https://raw.githubusercontent.com/impact-scholars/isp-actions-config/v0.2.0/isp-micropublication-2025.yml
 
 project:
   authors:
@@ -103,7 +100,6 @@ project:
   exports:
   - format: typst
     id: typst-pdf
-    template: https://github.com/impact-scholars/isp-lapreprint-typst.git
     breakable_figures: true
     articles:
     - file: index.md
@@ -112,3 +108,6 @@ project:
       title:
   doi: 10.5281/zenodo.20606455
   date: 2026-06-09
+  options:
+    oaktree-sapling:
+      edition: isp-micropublication-2025
